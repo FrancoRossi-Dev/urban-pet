@@ -1,0 +1,72 @@
+src/
+│
+├── app/                     # Next.js routes
+│   ├── layout.tsx
+│   ├── page.tsx
+│   │
+│   ├── login/
+│   │   └── page.tsx
+│   │
+│   ├── dashboard/
+│   │   ├── page.tsx
+│   │   ├── appointments/
+│   │   │   └── page.tsx
+│   │   └── pets/
+│   │       └── page.tsx
+│   │
+│   └── api/                 # API routes (optional)
+│       └── appointments/
+│           └── route.ts
+│
+├── components/              # Reusable UI
+│   ├── ui/
+│   │   ├── Button.tsx
+│   │   ├── Input.tsx
+│   │   └── Card.tsx
+│   │
+│   ├── forms/
+│   │   ├── LoginForm.tsx
+│   │   └── AppointmentForm.tsx
+│   │
+│   └── layout/
+│       ├── Navbar.tsx
+│       └── Sidebar.tsx
+│
+├── features/                # Business domains (very scalable)
+│   ├── auth/
+│   │   ├── actions.ts
+│   │   ├── hooks.ts
+│   │   └── types.ts
+│   │
+│   ├── appointments/
+│   │   ├── actions.ts
+│   │   ├── queries.ts
+│   │   ├── types.ts
+│   │   └── utils.ts
+│   │
+│   └── pets/
+│       ├── actions.ts
+│       ├── queries.ts
+│       └── types.ts
+│
+├── lib/                     # External services / utilities
+│   ├── supabase/
+│   │   ├── client.ts
+│   │   ├── server.ts
+│   │   └── middleware.ts
+│   │
+│   ├── utils.ts
+│   └── constants.ts
+│
+├── hooks/                   # Global hooks
+│   ├── useUser.ts
+│   └── useAppointments.ts
+│
+├── types/                   # Global TypeScript types
+│   ├── database.ts
+│   └── index.ts
+│
+├── styles/
+│   └── globals.css
+│
+└── middleware.ts            # auth protection
